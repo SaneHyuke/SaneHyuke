@@ -27,6 +27,8 @@ Sou desenvolvedor focado em baixo nível no ecossistema Android, engenharia de s
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
 | 🐧 **[Ikarios Kernel 6.12](https://github.com/SaneHyuke/android_kernel_samsung_a12s-6.12)** | Kernel Linux 6.12.x (Vanilla / ACK) para Samsung Galaxy A12s (`SM-A127F` / Exynos 850). | `C` `Linux Kernel` |
+
+ HyugaKernel ACK-a217                            https://github.com/SaneHyuke/HyugaKernel-a21s.git
 | 🍳 **[Uka Kitchen Vanilla](https://github.com/SaneHyuke/Uka-Kitchen-Vanilla-)** | Android ROM Kitchen multiplataforma com interface moderna para manipulação de partições e imagens. | `Python` `PySide6` |
 | ⚡ **[LUMINUS DSU Loader](https://github.com/SaneHyuke/luminus-loader)** | Utilitário Android moderno para instalação e gerenciamento de imagens GSI via DSU. | `Kotlin` `Android` |
 | ♿ **[Lumia Accessibility](https://github.com/SaneHyuke/lumia-accessibility)** | Soluções e ferramentas focadas em acessibilidade e síntese de voz no Android. | `Java` `Android` |
