@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="512" height="512" rx="64" fill="url(#bg)"/>
+  <rect x="8" y="8" width="496" height="496" rx="58" fill="none" stroke="#3B82F6" stroke-width="2" opacity="0.6"/>
+
+  <!-- Monograma: H + S interligados -->
+  <g filter="url(#glow)">
+    <path d="M176 132 L176 320" stroke="#FFFFFF" stroke-width="36" stroke-linecap="round" fill="none"/>
+    <path d="M284 132 L284 320" stroke="#FFFFFF" stroke-width="36" stroke-linecap="round" fill="none"/>
+    <path d="M176 226 L284 226" stroke="#FFFFFF" stroke-width="36" stroke-linecap="round" fill="none"/>
+    <path d="M352 158
+             C352 140 320 132 292 136
+             C256 141 240 162 248 184
+             C258 210 318 218 352 226
+             C388 236 396 262 374 284
+             C354 304 316 306 294 298"
+          stroke="#60A5FA" stroke-width="24" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Texto centralizado, sem corte nas bordas -->
+  <text x="256" y="398" font-family="sans-serif" font-size="28" font-weight="700"
+        fill="#FFFFFF" text-anchor="middle" letter-spacing="3">SANE HYUKE</text>
+  <text x="256" y="434" font-family="sans-serif" font-size="15" font-weight="400"
+        fill="#93C5FD" text-anchor="middle" letter-spacing="1.5">KERNEL · ANDROID · AI</text>
+</svg>
