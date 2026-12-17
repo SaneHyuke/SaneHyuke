@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/SaneHyuke/SaneHyuke/raw/master/assets/logo-sanehyuke.svg" width="140" alt="Logo SaneHyuke" />
+  <img src="https://github.com/SaneHyuke/SaneHyuke/raw/master/assets/logo-sanehyuke.png" width="140" alt="Logo SaneHyuke" />
 
   <a href="https://github.com/SaneHyuke">
     <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:1E3A8A,100:2563EB&height=165&section=header&text=Sane%20Hyuke&fontColor=FFFFFF&fontSize=42&fontAlignY=42&desc=Kernel%20Maintainer%20%E2%80%A2%20Android%20ROM%20Developer%20%E2%80%A2%20AI%20%26%20Software%20Engineer&descAlignY=68&descSize=15&animation=fadeIn" width="100%" alt="Sane Hyuke Banner" />
