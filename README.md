@@ -1,10 +1,6 @@
 <div align="center">
   <img src="https://github.com/SaneHyuke/SaneHyuke/raw/master/assets/logo-sanehyuke-banner.png" width="600" alt="Banner SaneHyuke" />
 
-  <a href="https://github.com/SaneHyuke">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:1E3A8A,100:2563EB&height=165&section=header&text=Sane%20Hyuke&fontColor=FFFFFF&fontSize=42&fontAlignY=42&desc=Kernel%20Maintainer%20%E2%80%A2%20Android%20ROM%20Developer%20%E2%80%A2%20AI%20%26%20Software%20Engineer&descAlignY=68&descSize=15&animation=fadeIn" width="100%" alt="Sane Hyuke Banner" />
-  </a>
-
   <a href="https://t.me/SaneHyuke"><img src="https://img.shields.io/badge/Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://t.me/PegasusOS"><img src="https://img.shields.io/badge/PegasusOS-1F6FEB?style=for-the-badge&logo=telegram&logoColor=white" alt="PegasusOS" /></a>
   <a href="https://creatorflix.com.br"><img src="https://img.shields.io/badge/CreatorFlix-FF6B00?style=for-the-badge&logo=youtube&logoColor=white" alt="CreatorFlix" /></a>
