@@ -52,12 +52,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
       <p>Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates.</p>
       <code>Kotlin</code> <code>Android</code> <code>DSU</code>
     </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/SaneHyuke/lumia-accessibility">Lumia Accessibility</a></strong><br />
-      <sub>Acessibilidade · <code>Android SDK</code></sub><br /><img src="https://img.shields.io/github/stars/SaneHyuke/lumia-accessibility?style=flat-square&color=1F6FEB&label=stars" alt="Lumia Accessibility stars" />
-      <p>Soluções nativas e ferramentas assistivas focadas em acessibilidade e síntese de voz (TTS) no ecossistema Android.</p>
-      <code>Java</code> <code>Android</code> <code>TTS</code>
-    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
@@ -87,7 +82,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 
 - **Kernel Porting (ACK / Vanilla):** Adaptação de device trees, drivers de hardware e patches de compatibilidade para manter o Galaxy A12s (`exynos3830`) alinhado às árvores Linux 6.1 e 6.12+.
 - **ROM Kitchens & Partições:** Engenharia de ferramentas desktop em `Python + PySide6` para manipulação segura de imagens `super`, `vendor_boot`, `erofs` e `ext4` multiplataforma.
-- **DSU & Acessibilidade:** Desenvolvimento nativo em `Kotlin` e `Java` para boot ágil de GSIs sem alterações permanentes e suporte aprimorado de síntese de voz.
+- **DSU:** Desenvolvimento nativo em `Kotlin` para boot ágil de GSIs via Dynamic System Updates, sem alterações permanentes no dispositivo.
 
 </details>
 
