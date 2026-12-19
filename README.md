@@ -22,7 +22,7 @@ Desenvolvedor focado em **sistemas de baixo nível** no ecossistema Android, eng
 # SaneHyuke@kernel-lab — Ambiente & Alvos Principais
 target_soc:     "Samsung Exynos 850 (exynos3830 / ARM64)"
 kernel_trees:   ["Linux 6.1 LTS", "Linux 6.12+ (ACK / Vanilla)"]
-core_projects:  ["Ikarios Kernel", "Uka Vanilla Kitchen", "LUMINUS DSU Loader"]
+core_projects:  ["Ikarios Kernel", "Maluma Kitchen IceCream", "LUMINUS DSU Loader"]
 primary_stack:  ["C", "Python / PySide6", "Kotlin", "Java", "Shell"]
 ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 ```
@@ -34,7 +34,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [**Ikarios Kernel 6.12**](https://github.com/SaneHyuke/android_kernel_samsung_a12s-6.12) | Port de Kernel Linux 6.12.x (Vanilla / ACK) com foco em bring-up moderno para o Samsung Galaxy A12s (`SM-A127F` / Exynos 850). | `C` · `Linux Kernel` · `ARM64` |
-| [**Uka Vanilla Kitchen**](https://github.com/SaneHyuke/Uka-Vanilla-Kitchen) | Android ROM Kitchen multiplataforma com interface desktop moderna para extração, repacking e manipulação segura de partições. | `Python` · `PySide6` · `Qt` |
+| [**Maluma Kitchen IceCream**](https://github.com/SaneHyuke/Maluma_Kitchen_IceCream) | Android ROM Kitchen multiplataforma (v1.0.0) com interface desktop moderna para extração, repacking e manipulação segura de partições. | `Python` · `PySide6` · `Qt` |
 | [**LUMINUS DSU Loader**](https://github.com/SaneHyuke/luminus-loader) | Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates. | `Kotlin` · `Android` · `DSU` |
 
 ---
