@@ -89,7 +89,6 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 </div>
 
 <div align="center">
-  <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaneHyuke&theme=github_dark" alt="GitHub Profile Details" />
   <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaneHyuke&theme=github_dark" alt="GitHub Stats" />
   <img width="490" src="https://streak-stats.demolab.com?user=SaneHyuke&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
