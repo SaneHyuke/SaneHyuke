@@ -21,7 +21,7 @@ Desenvolvedor focado em sistemas de baixo nível no ecossistema Android, engenha
 # SaneHyuke@kernel-lab — Ambiente & Alvos Principais
 target_soc:     "Samsung Exynos 850 (exynos3830 / ARM64)"
 kernel_trees:   ["Linux 6.1 LTS", "Linux 6.12+ (ACK / Vanilla)"]
-core_projects:  ["Ikarios Kernel", "PegasusOS", "Uka Kitchen", "LUMINUS DSU"]
+core_projects:  ["Ikarios Kernel", "Uka Vanilla Kitchen", "LUMINUS DSU Loader"]
 primary_stack:  ["C", "Python / PySide6", "Kotlin", "Java", "Shell"]
 ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 ```
@@ -39,8 +39,8 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
       <code>C</code> <code>Linux Kernel</code> <code>ARM64</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/SaneHyuke/Uka-Kitchen-Vanilla-">Uka Kitchen Vanilla</a></strong><br />
-      <sub>ROM Tooling · <code>Windows · Linux</code></sub><br /><img src="https://img.shields.io/github/stars/SaneHyuke/Uka-Kitchen-Vanilla-?style=flat-square&color=1F6FEB&label=stars" alt="Uka Kitchen Vanilla stars" />
+      <strong><a href="https://github.com/SaneHyuke/Uka-Vanilla-Kitchen">Uka Vanilla Kitchen</a></strong><br />
+      <sub>ROM Tooling · <code>Windows · Linux</code></sub><br /><img src="https://img.shields.io/github/stars/SaneHyuke/Uka-Vanilla-Kitchen?style=flat-square&color=1F6FEB&label=stars" alt="Uka Vanilla Kitchen stars" />
       <p>Android ROM Kitchen multiplataforma com interface desktop moderna para extração, repacking e manipulação de partições.</p>
       <code>Python</code> <code>PySide6</code> <code>Qt</code>
     </td>
