@@ -32,3 +32,8 @@ kernel_trees:   ["Linux 6.1 LTS", "Linux 6.12+ (ACK / Vanilla)"]
 core_projects:  ["Ikarios Kernel", "Uka Vanilla Kitchen", "LUMINUS DSU Loader"]
 primary_stack:  ["C", "Python / PySide6", "Kotlin", "Java", "Shell"]
 ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
+
+Projeto	Descrição	Tecnologias
+Ikarios Kernel 6.12	Port de Kernel Linux 6.12.x (Vanilla / ACK) com foco em bring-up moderno para o Samsung Galaxy A12s (SM-A127F / exynos3830)	 ·  ·
+Uka Vanilla Kitchen	Android ROM Kitchen multiplataforma com interface desktop moderna para extração, repacking e manipulação segura de partições	 ·  ·
+LUMINUS DSU Loader	Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates	 ·  ·
