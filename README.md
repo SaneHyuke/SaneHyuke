@@ -1,19 +1,12 @@
 <div align="center">
+  <img src="https://github.com/SaneHyuke/SaneHyuke/raw/master/assets/logo-sanehyuke-banner.png" width="600" alt="Banner SaneHyuke" />
 
-# <img src="https://raw.githubusercontent.com/SaneHyuke/SaneHyuke/master/assets/logo-sanehyuke-banner.png" width="600" alt="Banner SaneHyuke"/>
+  <h3>Desenvolvedor · Sistemas de Baixo Nível · Android · Kernel Linux · Ferramentas Open-Source</h3>
 
-### Desenvolvedor · Sistemas de Baixo Nível · Android · Kernel Linux · Ferramentas Open-Source
-
-<a href="https://t.me/SaneHyuke">
-  <img src="https://img.shields.io/badge/Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-</a>
-<a href="https://t.me/PegasusOS">
-  <img src="https://img.shields.io/badge/PegasusOS-1F6FEB?style=for-the-badge&logo=telegram&logoColor=white" alt="PegasusOS"/>
-</a>
-<a href="https://creatorflix.com.br">
-  <img src="https://img.shields.io/badge/CreatorFlix-FF6B00?style=for-the-badge&logo=youtube&logoColor=white" alt="CreatorFlix"/>
-</a>
-
+  <a href="https://t.me/SaneHyuke"><img src="https://img.shields.io/badge/Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://t.me/PegasusOS"><img src="https://img.shields.io/badge/PegasusOS-1F6FEB?style=for-the-badge&logo=telegram&logoColor=white" alt="PegasusOS" /></a>
+  <a href="https://creatorflix.com.br"><img src="https://img.shields.io/badge/CreatorFlix-FF6B00?style=for-the-badge&logo=youtube&logoColor=white" alt="CreatorFlix" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SaneHyuke&label=Visitas&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
@@ -22,8 +15,8 @@
 
 Desenvolvedor focado em **sistemas de baixo nível** no ecossistema Android, engenharia de software e automação. Atuo principalmente no **bring-up e port de Kernels Linux modernos (ACK / Vanilla)** para dispositivos Samsung com chipset **Exynos 850 (exynos3830)**, além do desenvolvimento de **ROM Kitchens multiplataforma** e utilitários nativos para a comunidade.
 
-🎯 **Foco atual:** Bring-up de Kernels Linux 6.1 / 6.12+ (Exynos 850), port de ROMs customizadas e automação de build.
-🚀 **Objetivo:** Entregar suporte de software moderno, estável e ferramentas abertas para a comunidade Android.
+- 🎯 **Foco atual:** Bring-up de Kernels Linux 6.1 / 6.12+ (Exynos 850), port de ROMs customizadas e automação de build.
+- 🚀 **Objetivo:** Entregar suporte de software moderno, estável e ferramentas abertas para a comunidade Android.
 
 ```yaml
 # SaneHyuke@kernel-lab — Ambiente & Alvos Principais
@@ -32,8 +25,67 @@ kernel_trees:   ["Linux 6.1 LTS", "Linux 6.12+ (ACK / Vanilla)"]
 core_projects:  ["Ikarios Kernel", "Uka Vanilla Kitchen", "LUMINUS DSU Loader"]
 primary_stack:  ["C", "Python / PySide6", "Kotlin", "Java", "Shell"]
 ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
+```
 
-Projeto	Descrição	Tecnologias
-Ikarios Kernel 6.12	Port de Kernel Linux 6.12.x (Vanilla / ACK) com foco em bring-up moderno para o Samsung Galaxy A12s (SM-A127F / exynos3830)	 ·  ·
-Uka Vanilla Kitchen	Android ROM Kitchen multiplataforma com interface desktop moderna para extração, repacking e manipulação segura de partições	 ·  ·
-LUMINUS DSU Loader	Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates	 ·  ·
+---
+
+## 🚀 Projetos em Destaque
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [**Ikarios Kernel 6.12**](https://github.com/SaneHyuke/android_kernel_samsung_a12s-6.12) | Port de Kernel Linux 6.12.x (Vanilla / ACK) com foco em bring-up moderno para o Samsung Galaxy A12s (`SM-A127F` / Exynos 850). | `C` · `Linux Kernel` · `ARM64` |
+| [**Uka Vanilla Kitchen**](https://github.com/SaneHyuke/Uka-Vanilla-Kitchen) | Android ROM Kitchen multiplataforma com interface desktop moderna para extração, repacking e manipulação segura de partições. | `Python` · `PySide6` · `Qt` |
+| [**LUMINUS DSU Loader**](https://github.com/SaneHyuke/luminus-loader) | Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates. | `Kotlin` · `Android` · `DSU` |
+
+---
+
+## 🧰 Tecnologias & Ferramentas
+
+<table>
+  <tr>
+    <td width="180"><strong>Sistemas &amp; Kernel</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Shell Script" />
+    </td>
+  </tr>
+  <tr>
+    <td width="180"><strong>Android &amp; Desktop</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
+      <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
+    </td>
+  </tr>
+  <tr>
+    <td width="180"><strong>CI/CD &amp; Automação</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+    </td>
+  </tr>
+</table>
+
+---
+
+<details>
+  <summary><strong>Notas de Arquitetura: Exynos 850 Bring-up &amp; Pipeline Android</strong></summary>
+
+- **Kernel Porting (ACK / Vanilla):** Adaptação de device trees, drivers de hardware e patches de compatibilidade para manter o Galaxy A12s (`exynos3830`) alinhado às árvores Linux 6.1 e 6.12+.
+- **ROM Kitchens &amp; Partições:** Engenharia de ferramentas desktop em `Python + PySide6` para manipulação segura de imagens `super`, `vendor_boot`, `erofs` e `ext4` multiplataforma.
+- **DSU:** Desenvolvimento nativo em `Kotlin` para boot ágil de GSIs via Dynamic System Updates, sem alterações permanentes no dispositivo.
+
+</details>
+
+---
+
+## 📊 Métricas no GitHub
+
+<div align="center">
+  <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaneHyuke&theme=github_dark" alt="GitHub Profile Details" />
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaneHyuke&theme=github_dark" alt="GitHub Stats" />
+  <img width="490" src="https://streak-stats.demolab.com?user=SaneHyuke&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
