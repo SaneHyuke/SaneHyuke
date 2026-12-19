@@ -15,13 +15,13 @@
 
 Desenvolvedor focado em **sistemas de baixo nível** no ecossistema Android, engenharia de software e automação. Atuo principalmente no **bring-up e port de Kernels Linux modernos (ACK / Vanilla)** para dispositivos Samsung com chipset **Exynos 850 (exynos3830)**, além do desenvolvimento de **ROM Kitchens multiplataforma** e utilitários nativos para a comunidade.
 
-- 🎯 **Foco atual:** Bring-up de Kernels Linux 6.1 / 6.12+ (Exynos 850), port de ROMs customizadas e automação de build.
+- 🎯 **Foco atual:** Bring-up de Kernels Linux 6.12+ (Exynos 850), port de ROMs customizadas e automação de build.
 - 🚀 **Objetivo:** Entregar suporte de software moderno, estável e ferramentas abertas para a comunidade Android.
 
 ```yaml
 # SaneHyuke@kernel-lab — Ambiente & Alvos Principais
 target_soc:     "Samsung Exynos 850 (exynos3830 / ARM64)"
-kernel_trees:   ["Linux 6.1 LTS", "Linux 6.12+ (ACK / Vanilla)"]
+kernel_trees:   ["Linux 6.12+ (ACK / Vanilla)"]
 core_projects:  ["Ikarios Kernel", "Maluma Kitchen IceCream", "LUMINUS DSU Loader"]
 primary_stack:  ["C", "Python / PySide6", "Kotlin", "Java", "Shell"]
 ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
@@ -74,7 +74,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 <details>
   <summary><strong>Notas de Arquitetura: Exynos 850 Bring-up &amp; Pipeline Android</strong></summary>
 
-- **Kernel Porting (ACK / Vanilla):** Adaptação de device trees, drivers de hardware e patches de compatibilidade para manter o Galaxy A12s (`exynos3830`) alinhado às árvores Linux 6.1 e 6.12+.
+- **Kernel Porting (ACK / Vanilla):** Adaptação de device trees, drivers de hardware e patches de compatibilidade para manter o Galaxy A12s (`exynos3830`) alinhado às árvores Linux 6.12+.
 - **ROM Kitchens &amp; Partições:** Engenharia de ferramentas desktop em `Python + PySide6` para manipulação segura de imagens `super`, `vendor_boot`, `erofs` e `ext4` multiplataforma.
 - **DSU:** Desenvolvimento nativo em `Kotlin` para boot ágil de GSIs via Dynamic System Updates, sem alterações permanentes no dispositivo.
 
