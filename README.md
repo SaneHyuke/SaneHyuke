@@ -85,6 +85,10 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 ## 📊 Métricas no GitHub
 
 <div align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSaneHyuke&query=public_repos&label=Reposit%C3%B3rios%20p%C3%BAblicos&color=1F6FEB&style=for-the-badge" alt="Repositórios públicos" />
+</div>
+
+<div align="center">
   <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaneHyuke&theme=github_dark" alt="GitHub Profile Details" />
   <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaneHyuke&theme=github_dark" alt="GitHub Stats" />
   <img width="490" src="https://streak-stats.demolab.com?user=SaneHyuke&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
