@@ -292,7 +292,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
 ];
 
 export const ORIGINAL_README_MARKDOWN = `<div align="center">
-  <img src="https://github.com/SaneHyuke/SaneHyuke/raw/master/assets/logo-sanehyuke-banner.png" width="600" alt="Banner SaneHyuke" />
+  <img src="assets/logo-sanehyuke-banner.png" width="600" alt="Banner SaneHyuke" />
 
   <h3>Dev · Maintainer · Porter OneUI</h3>
 
