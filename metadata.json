@@ -1,0 +1,6 @@
+{
+  "name": "SaneHyuke",
+  "description": "Portfólio de engenharia Android de baixo nível, bring-up de kernels Linux 6.12+ para Samsung Exynos 850, ROM Kitchens multiplataforma e utilitários DSU.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
