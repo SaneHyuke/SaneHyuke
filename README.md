@@ -24,8 +24,8 @@ target_soc:     "Samsung Exynos 850 (exynos3830 / ARM64)"
 target_device:  "Samsung Galaxy A12s (SM-A127F)"
 firmware_base:  "7.3.2 (A12s)"
 kernel_trees:   ["Samsung ACK 7.3", "Linux 6.12+ (ACK / Vanilla)"]
-core_projects:  ["Yamuzi Kernel 7.3", "Ikarios Kernel", "Maluma Kitchen IceCream", "LUMINUS DSU Loader"]
-primary_stack:  ["C", "Python / PySide6", "Kotlin", "Java", "Shell"]
+core_projects:  ["Yamuzi Kernel 7.3", "Ikarios Kernel", "Alias Kitchen V26.1", "LUMINUS DSU Loader"]
+primary_stack:  ["C", "Python / Flet", "Kotlin", "Java", "Shell"]
 ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 ```
 
@@ -37,7 +37,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 |---|---|---|
 | [**Yamuzi Kernel 7.3**](https://github.com/SaneHyuke/android_kernel_samsung_a12s-7.3-ACK) | Kernel Samsung ACK 7.3 para o Galaxy A12s (`SM-A127F` / Exynos 850), baseado na firmware base **7.3.2**, com foco em estabilidade e compatibilidade. | `C` · `Linux Kernel` · `ARM64` |
 | [**Ikarios Kernel 6.12**](https://github.com/SaneHyuke/android_kernel_samsung_a12s-6.12) | Port de Kernel Linux 6.12.x (Vanilla / ACK) com foco em bring-up moderno para o Samsung Galaxy A12s (`SM-A127F` / Exynos 850). | `C` · `Linux Kernel` · `ARM64` |
-| [**Maluma Kitchen IceCream**](https://github.com/SaneHyuke/Maluma_Kitchen_IceCream) | Android ROM Kitchen multiplataforma (v1.0.0) com interface desktop moderna para extração, repacking e manipulação segura de partições. | `Python` · `PySide6` · `Qt` |
+| [**Alias Kitchen V26.1**](https://github.com/SaneHyuke/Alias-Kitchen-V26.1) | Android ROM Kitchen multiplataforma (V26.1) com interface Flet compacta e fluida para extração, repacking e manipulação segura de partições (`super`, boot, AVB), debloat, CSC Samsung e build de ZIP flashável/TAR Odin. | `Python` · `Flet` |
 | [**LUMINUS DSU Loader**](https://github.com/SaneHyuke/luminus-loader) | Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates. | `Kotlin` · `Android` · `DSU` |
 
 ---
@@ -57,7 +57,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
     <td width="180"><strong>Android &amp; Desktop</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
+      <img src="https://img.shields.io/badge/Flet-FFD54F?style=for-the-badge&logo=flet&logoColor=black" alt="Flet" />
       <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
       <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
       <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
@@ -78,7 +78,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
   <summary><strong>Notas de Arquitetura: Exynos 850 Bring-up &amp; Pipeline Android</strong></summary>
 
 - **Kernel Porting (ACK / Vanilla):** Adaptação de device trees, drivers de hardware e patches de compatibilidade para manter o Galaxy A12s (`exynos3830`) alinhado às árvores Linux 6.12+.
-- **ROM Kitchens &amp; Partições:** Engenharia de ferramentas desktop em `Python + PySide6` para manipulação segura de imagens `super`, `vendor_boot`, `erofs` e `ext4` multiplataforma.
+- **ROM Kitchens &amp; Partições:** Engenharia de ferramentas desktop em `Python + Flet` para manipulação segura de imagens `super`, `vendor_boot`, `erofs` e `ext4` multiplataforma.
 - **DSU:** Desenvolvimento nativo em `Kotlin` para boot ágil de GSIs via Dynamic System Updates, sem alterações permanentes no dispositivo.
 
 </details>
