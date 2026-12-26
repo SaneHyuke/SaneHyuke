@@ -15,12 +15,14 @@
 
 Dev, Maintainer e Porter OneUI focado em **sistemas de baixo nível** no ecossistema Android, engenharia de software e automação. Atuo principalmente no **bring-up e port de Kernels Linux modernos (ACK / Vanilla)** para dispositivos Samsung com chipset **Exynos 850 (exynos3830)**, além do desenvolvimento de **ROM Kitchens multiplataforma** e utilitários nativos para a comunidade.
 
-- 🎯 **Foco atual:** Bring-up de Kernels Linux 6.12+ (Exynos 850), port de ROMs customizadas e automação de build.
+- 🎯 **Foco atual:** Bring-up de Kernels Linux 6.12+ (Exynos 850), port de ROMs customizadas sobre a base **7.3.2** do Galaxy A12s (`SM-A127F`) e automação de build.
 - 🚀 **Objetivo:** Entregar suporte de software moderno, estável e ferramentas abertas para a comunidade Android.
 
 ```yaml
 # SaneHyuke@kernel-lab — Ambiente & Alvos Principais
 target_soc:     "Samsung Exynos 850 (exynos3830 / ARM64)"
+target_device:  "Samsung Galaxy A12s (SM-A127F)"
+firmware_base:  "7.3.2 (A12s)"
 kernel_trees:   ["Linux 6.12+ (ACK / Vanilla)"]
 core_projects:  ["Ikarios Kernel", "Maluma Kitchen IceCream", "LUMINUS DSU Loader"]
 primary_stack:  ["C", "Python / PySide6", "Kotlin", "Java", "Shell"]
