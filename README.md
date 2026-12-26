@@ -23,8 +23,8 @@ Dev, Maintainer e Porter OneUI focado em **sistemas de baixo nível** no ecossis
 target_soc:     "Samsung Exynos 850 (exynos3830 / ARM64)"
 target_device:  "Samsung Galaxy A12s (SM-A127F)"
 firmware_base:  "7.3.2 (A12s)"
-kernel_trees:   ["Linux 6.12+ (ACK / Vanilla)"]
-core_projects:  ["Ikarios Kernel", "Maluma Kitchen IceCream", "LUMINUS DSU Loader"]
+kernel_trees:   ["Samsung ACK 7.3", "Linux 6.12+ (ACK / Vanilla)"]
+core_projects:  ["Yamuzi Kernel 7.3", "Ikarios Kernel", "Maluma Kitchen IceCream", "LUMINUS DSU Loader"]
 primary_stack:  ["C", "Python / PySide6", "Kotlin", "Java", "Shell"]
 ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 ```
@@ -35,6 +35,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [**Yamuzi Kernel 7.3**](https://github.com/SaneHyuke/android_kernel_samsung_a12s-7.3-ACK) | Kernel Samsung ACK 7.3 para o Galaxy A12s (`SM-A127F` / Exynos 850), baseado na firmware base **7.3.2**, com foco em estabilidade e compatibilidade. | `C` · `Linux Kernel` · `ARM64` |
 | [**Ikarios Kernel 6.12**](https://github.com/SaneHyuke/android_kernel_samsung_a12s-6.12) | Port de Kernel Linux 6.12.x (Vanilla / ACK) com foco em bring-up moderno para o Samsung Galaxy A12s (`SM-A127F` / Exynos 850). | `C` · `Linux Kernel` · `ARM64` |
 | [**Maluma Kitchen IceCream**](https://github.com/SaneHyuke/Maluma_Kitchen_IceCream) | Android ROM Kitchen multiplataforma (v1.0.0) com interface desktop moderna para extração, repacking e manipulação segura de partições. | `Python` · `PySide6` · `Qt` |
 | [**LUMINUS DSU Loader**](https://github.com/SaneHyuke/luminus-loader) | Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates. | `Kotlin` · `Android` · `DSU` |
