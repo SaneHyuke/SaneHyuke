@@ -94,6 +94,7 @@ ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
 
 <div align="center">
   <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaneHyuke&theme=github_dark" alt="GitHub Stats" />
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaneHyuke&theme=github_dark" alt="Perfil Detalhado" />
   <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SaneHyuke&theme=github_dark" alt="Repos por Linguagem" />
   <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SaneHyuke&theme=github_dark" alt="Linguagem Mais Usada" />
   <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SaneHyuke&theme=github_dark" alt="Tempo Produtivo" />
