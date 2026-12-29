@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/sanehyuke-banner.svg" width="100%" alt="Banner SaneHyuke" />
+  <img src="assets/logo-sanehyuke-banner.png" width="100%" alt="Banner SaneHyuke" />
 
   <a href="https://t.me/SaneHyuke"><img src="https://img.shields.io/badge/Telegram-161C27?style=flat-square&logo=telegram&logoColor=E6EDF3&labelColor=2F81F7" alt="Telegram" /></a>
   <a href="https://t.me/PegasusOS"><img src="https://img.shields.io/badge/PegasusOS-161C27?style=flat-square&logo=telegram&logoColor=E6EDF3&labelColor=2F81F7" alt="PegasusOS" /></a>
