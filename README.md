@@ -1,105 +1,136 @@
 <div align="center">
-  <img src="assets/logo-sanehyuke-banner.png" width="600" alt="Banner SaneHyuke" />
+  <img src="assets/sanehyuke-banner.svg" width="100%" alt="Banner SaneHyuke" />
 
-  <h3>Dev · Maintainer · Porter OneUI</h3>
+  <a href="https://t.me/SaneHyuke"><img src="https://img.shields.io/badge/Telegram-161C27?style=flat-square&logo=telegram&logoColor=E6EDF3&labelColor=2F81F7" alt="Telegram" /></a>
+  <a href="https://t.me/PegasusOS"><img src="https://img.shields.io/badge/PegasusOS-161C27?style=flat-square&logo=telegram&logoColor=E6EDF3&labelColor=2F81F7" alt="PegasusOS" /></a>
+  <a href="https://creatorflix.com.br"><img src="https://img.shields.io/badge/CreatorFlix-161C27?style=flat-square&logo=youtube&logoColor=E6EDF3&labelColor=2F81F7" alt="CreatorFlix" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SaneHyuke&label=Visitas&color=2F81F7&style=flat-square" alt="Visitas ao perfil" />
 
-  <a href="https://t.me/SaneHyuke"><img src="https://img.shields.io/badge/Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://t.me/PegasusOS"><img src="https://img.shields.io/badge/PegasusOS-1F6FEB?style=for-the-badge&logo=telegram&logoColor=white" alt="PegasusOS" /></a>
-  <a href="https://creatorflix.com.br"><img src="https://img.shields.io/badge/CreatorFlix-FF6B00?style=for-the-badge&logo=youtube&logoColor=white" alt="CreatorFlix" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SaneHyuke&label=Visitas&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
+  <sub>[Sobre](#sobre) &nbsp;·&nbsp; [Projetos](#projetos-em-destaque) &nbsp;·&nbsp; [Stack](#tecnologias--ferramentas) &nbsp;·&nbsp; [Arquitetura](#notas-de-arquitetura) &nbsp;·&nbsp; [Métricas](#métricas-no-github)</sub>
 </div>
 
 ---
 
-## 👨‍💻 Sobre Mim
+## Sobre
 
-Dev, Maintainer e Porter OneUI focado em **sistemas de baixo nível** no ecossistema Android, engenharia de software e automação. Atuo principalmente no **bring-up e port de Kernels Linux modernos (ACK / Vanilla)** para dispositivos Samsung com chipset **Exynos 850 (exynos3830)**, além do desenvolvimento de **ROM Kitchens multiplataforma** e utilitários nativos para a comunidade.
+Engenharia de sistemas Android de baixo nível com foco no bring-up e port de Kernels Linux modernos (ACK / Vanilla) para Samsung Exynos 850 (exynos3830), ROM Kitchens multiplataforma e utilitários nativos.
 
-- 🎯 **Foco atual:** Bring-up de Kernels Linux 6.12+ (Exynos 850), port de ROMs customizadas sobre a base **7.3.2** do Galaxy A12s (`SM-A127F`) e automação de build.
-- 🚀 **Objetivo:** Entregar suporte de software moderno, estável e ferramentas abertas para a comunidade Android.
+- **Foco atual:** Bring-up de Kernels Linux 6.12+ (Exynos 850), port de ROMs customizadas sobre a base 7.3.2 do Galaxy A12s (SM-A127F) e automação de build.
+- **Objetivo:** Entregar suporte de software moderno, estável e ferramentas abertas para a comunidade Android.
 
-```yaml
-# SaneHyuke@kernel-lab — Ambiente & Alvos Principais
-target_soc:     "Samsung Exynos 850 (exynos3830 / ARM64)"
-target_device:  "Samsung Galaxy A12s (SM-A127F)"
-firmware_base:  "7.3.2 (A12s)"
-kernel_trees:   ["Samsung ACK 7.3", "Linux 6.12+ (ACK / Vanilla)"]
-core_projects:  ["Yamuzi Kernel 7.3", "Ikarios Kernel", "Alias Kitchen V26.1", "LUMINUS DSU Loader"]
-primary_stack:  ["C", "Python / Flet", "Kotlin", "Java", "Shell"]
-ci_automation:  "GitHub Actions (Automated Kernel & ROM Builds)"
-```
+| Especificação | Configuração |
+| :--- | :--- |
+| **SoC Alvo** | Samsung Exynos 850 (exynos3830 / ARM64) |
+| **Dispositivo** | Samsung Galaxy A12s (SM-A127F) |
+| **Base Firmware** | 7.3.2 (A12s) |
+| **Árvores Kernel** | Samsung ACK 7.3 · Linux 6.12+ (ACK / Vanilla) |
+| **Automação CI** | GitHub Actions (Automated Kernel & ROM Builds) |
 
 ---
 
-## 🚀 Projetos em Destaque
+## Projetos em Destaque
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [**Yamuzi Kernel 7.3**](https://github.com/SaneHyuke/android_kernel_samsung_a12s-7.3-ACK) | Kernel Samsung ACK 7.3 para o Galaxy A12s (`SM-A127F` / Exynos 850), baseado na firmware base **7.3.2**, com foco em estabilidade e compatibilidade. | `C` · `Linux Kernel` · `ARM64` |
-| [**Ikarios Kernel 6.12**](https://github.com/SaneHyuke/android_kernel_samsung_a12s-6.12) | Port de Kernel Linux 6.12.x (Vanilla / ACK) com foco em bring-up moderno para o Samsung Galaxy A12s (`SM-A127F` / Exynos 850). | `C` · `Linux Kernel` · `ARM64` |
-| [**Alias Kitchen V26.1**](https://github.com/SaneHyuke/Alias-Kitchen-V26.1) | Android ROM Kitchen multiplataforma (V26.1) com interface Flet compacta e fluida para extração, repacking e manipulação segura de partições (`super`, boot, AVB), debloat, CSC Samsung e build de ZIP flashável/TAR Odin. | `Python` · `Flet` |
-| [**LUMINUS DSU Loader**](https://github.com/SaneHyuke/luminus-loader) | Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates. | `Kotlin` · `Android` · `DSU` |
-
----
-
-## 🧰 Tecnologias & Ferramentas
-
-<table>
+<table width="100%">
   <tr>
-    <td width="180"><strong>Sistemas &amp; Kernel</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Shell Script" />
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SaneHyuke/android_kernel_samsung_a12s-7.3-ACK">Yamuzi Kernel 7.3</a></h3>
+      <p>Kernel Samsung ACK 7.3 para o Galaxy A12s (SM-A127F / Exynos 850), baseado na firmware base 7.3.2, com foco em estabilidade e compatibilidade.</p>
+      <p><sub><code>C</code> · <code>Linux Kernel</code> · <code>ARM64</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SaneHyuke/android_kernel_samsung_a12s-6.12">Ikarios Kernel 6.12</a></h3>
+      <p>Port de Kernel Linux 6.12.x (Vanilla / ACK) com foco em bring-up moderno para o Samsung Galaxy A12s (SM-A127F / Exynos 850).</p>
+      <p><sub><code>C</code> · <code>Linux Kernel</code> · <code>ARM64</code></sub></p>
     </td>
   </tr>
   <tr>
-    <td width="180"><strong>Android &amp; Desktop</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Flet-FFD54F?style=for-the-badge&logo=flet&logoColor=black" alt="Flet" />
-      <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SaneHyuke/Alias-Kitchen-V26.1">Alias Kitchen V26.1</a></h3>
+      <p>Android ROM Kitchen multiplataforma com interface Flet compacta para extração, repacking e manipulação segura de partições (super, boot, AVB), debloat, CSC Samsung e build ZIP/TAR Odin.</p>
+      <p><sub><code>Python</code> · <code>Flet</code> · <code>Android</code></sub></p>
     </td>
-  </tr>
-  <tr>
-    <td width="180"><strong>CI/CD &amp; Automação</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SaneHyuke/luminus-loader">LUMINUS DSU Loader</a></h3>
+      <p>Utilitário Android moderno para instalação simplificada, gerenciamento e boot de imagens GSI via Dynamic System Updates.</p>
+      <p><sub><code>Kotlin</code> · <code>Android</code> · <code>DSU</code></sub></p>
     </td>
   </tr>
 </table>
 
 ---
 
-<details>
-  <summary><strong>Notas de Arquitetura: Exynos 850 Bring-up &amp; Pipeline Android</strong></summary>
+## Tecnologias & Ferramentas
 
-- **Kernel Porting (ACK / Vanilla):** Adaptação de device trees, drivers de hardware e patches de compatibilidade para manter o Galaxy A12s (`exynos3830`) alinhado às árvores Linux 6.12+.
-- **ROM Kitchens &amp; Partições:** Engenharia de ferramentas desktop em `Python + Flet` para manipulação segura de imagens `super`, `vendor_boot`, `erofs` e `ext4` multiplataforma.
-- **DSU:** Desenvolvimento nativo em `Kotlin` para boot ágil de GSIs via Dynamic System Updates, sem alterações permanentes no dispositivo.
+<table width="100%">
+  <tr>
+    <td width="190"><strong>Sistemas & Kernel</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/C-161C27?style=flat-square&logo=c&logoColor=E6EDF3&labelColor=11161F" alt="C" />
+      <img src="https://img.shields.io/badge/Linux-161C27?style=flat-square&logo=linux&logoColor=E6EDF3&labelColor=11161F" alt="Linux" />
+      <img src="https://img.shields.io/badge/Shell_Script-161C27?style=flat-square&logo=gnu-bash&logoColor=E6EDF3&labelColor=11161F" alt="Shell Script" />
+    </td>
+  </tr>
+  <tr>
+    <td width="190"><strong>Android & Desktop</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-161C27?style=flat-square&logo=python&logoColor=E6EDF3&labelColor=11161F" alt="Python" />
+      <img src="https://img.shields.io/badge/Flet-161C27?style=flat-square&logo=flet&logoColor=E6EDF3&labelColor=11161F" alt="Flet" />
+      <img src="https://img.shields.io/badge/Kotlin-161C27?style=flat-square&logo=kotlin&logoColor=E6EDF3&labelColor=11161F" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Java-161C27?style=flat-square&logo=openjdk&logoColor=E6EDF3&labelColor=11161F" alt="Java" />
+      <img src="https://img.shields.io/badge/Android-161C27?style=flat-square&logo=android&logoColor=E6EDF3&labelColor=11161F" alt="Android" />
+    </td>
+  </tr>
+  <tr>
+    <td width="190"><strong>CI/CD & Automação</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/GitHub_Actions-161C27?style=flat-square&logo=github-actions&logoColor=E6EDF3&labelColor=11161F" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Git-161C27?style=flat-square&logo=git&logoColor=E6EDF3&labelColor=11161F" alt="Git" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Notas de Arquitetura
+
+<details>
+  <summary><strong>Exynos 850 Bring-up &amp; Pipeline Android</strong></summary>
+  <br />
+
+- **Kernel Porting (ACK / Vanilla):** Adaptação de device trees, drivers de hardware e patches de compatibilidade para manter o Galaxy A12s (exynos3830) alinhado às árvores Linux 6.12+.
+- **ROM Kitchens & Partições:** Engenharia de ferramentas desktop em Python + Flet para manipulação segura de imagens super, vendor_boot, erofs e ext4 multiplataforma.
+- **Dynamic System Updates (DSU):** Desenvolvimento nativo em Kotlin para boot ágil de GSIs via Dynamic System Updates, sem alterações permanentes no dispositivo.
 
 </details>
 
 ---
 
-## 📊 Métricas no GitHub
+## Métricas no GitHub
 
-<!-- Métricas GitHub -->
 <div align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSaneHyuke&query=public_repos&label=Reposit%C3%B3rios%20p%C3%BAblicos&color=1F6FEB&style=for-the-badge" alt="Repositórios públicos" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSaneHyuke&query=public_repos&label=Reposit%C3%B3rios%20p%C3%BAblicos&color=2F81F7&labelColor=161C27&style=flat-square" alt="Repositórios públicos" />
 </div>
 
 <div align="center">
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaneHyuke&theme=github_dark" alt="GitHub Stats" />
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaneHyuke&theme=github_dark" alt="Perfil Detalhado" />
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SaneHyuke&theme=github_dark" alt="Repos por Linguagem" />
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SaneHyuke&theme=github_dark" alt="Linguagem Mais Usada" />
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SaneHyuke&theme=github_dark" alt="Tempo Produtivo" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaneHyuke&theme=github_dark" alt="GitHub Stats" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SaneHyuke&theme=github_dark" alt="Repositórios por Linguagem" />
 </div>
 
 <div align="center">
-  <img width="490" src="https://streak-stats.demolab.com?user=SaneHyuke&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SaneHyuke&theme=github_dark" alt="Linguagem Mais Usada" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SaneHyuke&theme=github_dark" alt="Tempo Produtivo" />
+</div>
+
+<div align="center">
+  <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaneHyuke&theme=github_dark" alt="Perfil Detalhado" />
+</div>
+
+<div align="center">
+  <img width="62%" src="https://streak-stats.demolab.com?user=SaneHyuke&theme=github-dark-blue&hide_border=false&border=212A38&background=11161F&ring=2F81F7&fire=2F81F7&currStreakLabel=E6EDF3&sideLabels=9BA7B4&dates=9BA7B4" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub>[Telegram](https://t.me/SaneHyuke) &nbsp;·&nbsp; [PegasusOS](https://t.me/PegasusOS) &nbsp;·&nbsp; [CreatorFlix](https://creatorflix.com.br)</sub>
 </div>
