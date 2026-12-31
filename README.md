@@ -3,7 +3,7 @@
 
   <a href="https://t.me/SaneHyuke"><img src="https://img.shields.io/badge/Telegram-161C27?style=flat-square&logo=telegram&logoColor=E6EDF3&labelColor=2F81F7" alt="Telegram" /></a>
   <a href="https://t.me/SaneHyukeChannel"><img src="https://img.shields.io/badge/Canal-161C27?style=flat-square&logo=telegram&logoColor=E6EDF3&labelColor=2F81F7" alt="Telegram Channel" /></a>
-  <a href="https://t.me/PegasusOS"><img src="https://img.shields.io/badge/PegasusOS-161C27?style=flat-square&logo=telegram&logoColor=E6EDF3&labelColor=2F81F7" alt="PegasusOS" /></a>
+  <a href="https://t.me/ProjectPegasusOS"><img src="https://img.shields.io/badge/PegasusOS-161C27?style=flat-square&logo=telegram&logoColor=E6EDF3&labelColor=2F81F7" alt="PegasusOS" /></a>
   <a href="https://creatorflix.com.br"><img src="https://img.shields.io/badge/CreatorFlix-161C27?style=flat-square&logo=youtube&logoColor=E6EDF3&labelColor=2F81F7" alt="CreatorFlix" /></a>
   <img src="https://komarev.com/ghpvc/?username=SaneHyuke&label=Visitas&color=2F81F7&style=flat-square" alt="Visitas ao perfil" />
 
@@ -133,5 +133,5 @@ Engenharia de sistemas Android de baixo nível com foco no bring-up e port de Ke
 ---
 
 <div align="center">
-  <sub>[Telegram](https://t.me/SaneHyuke) &nbsp;·&nbsp; [Canal](https://t.me/SaneHyukeChannel) &nbsp;·&nbsp; [PegasusOS](https://t.me/PegasusOS) &nbsp;·&nbsp; [CreatorFlix](https://creatorflix.com.br)</sub>
+  <sub>[Telegram](https://t.me/SaneHyuke) &nbsp;·&nbsp; [Canal](https://t.me/SaneHyukeChannel) &nbsp;·&nbsp; [PegasusOS](https://t.me/ProjectPegasusOS) &nbsp;·&nbsp; [CreatorFlix](https://creatorflix.com.br)</sub>
 </div>
