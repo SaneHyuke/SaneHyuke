@@ -109,20 +109,22 @@ Engenharia de sistemas Android de baixo nível com foco no bring-up e port de Ke
 
 <div align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSaneHyuke&query=public_repos&label=Reposit%C3%B3rios%20p%C3%BAblicos&color=2F81F7&labelColor=161C27&style=flat-square" alt="Repositórios públicos" />
+  <img src="https://img.shields.io/github/stars/SaneHyuke?color=2F81F7&label=Stars&labelColor=161C27&style=flat-square" alt="Stars" />
+  <img src="https://img.shields.io/github/followers/SaneHyuke?color=2F81F7&label=Seguidores&labelColor=161C27&style=flat-square" alt="Seguidores" />
 </div>
 
 <div align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaneHyuke&theme=github_dark" alt="GitHub Stats" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SaneHyuke&theme=github_dark" alt="Repositórios por Linguagem" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaneHyuke&theme=github_dark&hide_title=true" alt="GitHub Stats" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SaneHyuke&theme=github_dark&hide_title=true" alt="Repositórios por Linguagem" />
 </div>
 
 <div align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SaneHyuke&theme=github_dark" alt="Linguagem Mais Usada" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SaneHyuke&theme=github_dark" alt="Tempo Produtivo" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SaneHyuke&theme=github_dark&hide_title=true" alt="Linguagem Mais Usada" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SaneHyuke&theme=github_dark&hide_title=true" alt="Tempo Produtivo" />
 </div>
 
 <div align="center">
-  <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaneHyuke&theme=github_dark" alt="Perfil Detalhado" />
+  <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaneHyuke&theme=github_dark&hide_title=true" alt="Perfil Detalhado" />
 </div>
 
 <div align="center">
